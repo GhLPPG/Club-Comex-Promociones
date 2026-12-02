@@ -1,36 +1,45 @@
-## HISTORIA DE USUARIO 
+## HISTORIA DE USUARIO
 
 > 01_UserHistory.md
 
 ### HISTORIA Y PROPOSITO
->Definir el problema / necesidad desde la perspectiva del usuario [ <span style="color:#c1e8c1">Discovery</span> ]
-- Escribe aquí ....... **Quien** [Rol del usuario / Beneficiario]
-  **Que Quiere** [Realizar una acción / Funcionalidad]
-  **Para que** [Lograr un objetivo / Obtener un valor]
+
+> Definir el problema / necesidad desde la perspectiva del usuario 
+
+- **Quien**: El usuario es el vendedor / cajero de la sucursal.
+- **Que Quiere**: En base al cliente club comex que esta asignado a la venta, debe aplicar una promocion del programa de lealtad.
+- **Para que**: Para que le aplique un descuento de acuerdo a los parametros de la promocion.
 
 #### Mapeo del Proceso Actual (**)
-> Realizar un "walkthrough"" del proceso para conocer cómo funciona (****Opcional**)  [ <span style="color:#c1e8c1">Discovery</span> ] 
-1. Escribe aquí los pasos o procedimientos.......
 
+> Realizar un "walkthrough"" del proceso para conocer cómo funciona (****Opcional**) 
+
+1. Lllega el cliente y el cajero escanea la tarjeta de lealtad en el Punto de Venta
+2. El sistema valida la tarjeta club comex. Devuelve la informacion del cliente / perfil club comex.
+3. El vendedor ingresa los articulos al POS , ingresa el cupon y si los articulos tienen una promocion vigente aplica el descuento.
+4. El POS valida que los articulos tengan una promocion, el cupon sea valido y la promocion este vigente.
+5. Aplica el descuento en el POS a los articulos participantes.
 
 <br><br><br><br><br>
 
 ### OBJETIVO PRINCIPAL
-> La metas funcionales concretas del proyecto  [ <span style="color:#c1e8c1">Discovery</span> ]   [ <span style="color:#fad598">Análisis</span> ]
-- Escribe aquí la metas u objetivo principal......
 
+> La metas funcionales concretas del proyecto
 
+- Crear un modulo que actue como intermediario entre el POS y el LMS para poder aplicar una promocion en el POS evaluando y considerando el perfil del cliente.
 
 #### Propuesta General de Solución (**)
-> Resumen de ALTO nivel de cómo el equipo planea resolver ese problema  (****Opcional**)  [<span style="color:#c1e8c1">Discovery</span>] [<span style="color:#fad598">Análisis</span>] [<span style="color:#9be4f2">Diseño</span>]
-- Describe aquí la propuesta general de solución.
 
+> Resumen de ALTO nivel de cómo el equipo planea resolver ese problema  (****Opcional**) 
+
+- Vamos a crear un aplicativo background (console .net) para que reciba los datos de la venta (id cliente club comex y lista sku´s) y en base a eso consulte mediante un API rest al sistema LMS y obtenga una respuesta con la promocion que a su vez devolvera al POS para su aplicacion.
 
 <br><br><br><br><br>
 
 ### DETERMINAR ALCANCE
-> Identificar Límites donde inicia y termina, y que se incluye y excluye explícitamente  
-- Escribe aquí la definición del alcance.
 
+> Identificar Límites donde inicia y termina, y que se incluye y excluye explícitamente  
+
+- 
 
 _ _ _ 
